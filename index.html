@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klik</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f5f5f5;
+    }
+
+    .btn {
+      width: 220px;
+      height: 70px;
+      font-size: 24px;
+      border: none;
+      border-radius: 15px;
+      background: #111;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      background: #333;
+    }
+  </style>
+</head>
+<body>
+
+<button class="btn" onclick="kirimPesan()">Klik</button>
+
+<script>
+function kirimPesan() {
+  window.location.href = "https://wa.me/6283861084598?text=padill tek keren banget jir, anjay slebeww ter anjay anjay";
+}
+</script>
+
+</body>
+</html>
